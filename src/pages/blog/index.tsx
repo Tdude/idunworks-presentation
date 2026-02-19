@@ -26,11 +26,11 @@ const blogPosts: BlogPost[] = [
   {
     slug: 'node-server-deployment',
     title: 'Node Server Deployment: Beyond npm start',
-    excerpt: 'Your Express app works on localhost. Here\'s how to make it work everywhere else without the midnight panic calls.',
+    excerpt: 'Your Express app works on localhost. Here\'s how to make it work everywhere else without the midnight panic calls, from someone who\'s been woken up too many times.',
     category: 'devops',
     author: 'Brett & Tibbe',
     publishedAt: '2026-02-19',
-    readTime: '10 min'
+    readTime: '16 min'
   },
   {
     slug: 'nginx-quirks',
@@ -44,11 +44,11 @@ const blogPosts: BlogPost[] = [
   {
     slug: 'docker-explained',
     title: 'What Is Docker and Why Should You Care?',
-    excerpt: 'Containers aren\'t just hype. They solve real problems that bite every developer eventually. Here\'s why Docker matters.',
+    excerpt: 'Containers aren\'t just hype. They solve real problems that bite every developer eventually. Here\'s why Docker matters, from someone who lived through the before times.',
     category: 'devops',
     author: 'Brett & Tibbe',
     publishedAt: '2026-02-19',
-    readTime: '11 min'
+    readTime: '14 min'
   },
   {
     slug: 'spotting-seo-spam',
