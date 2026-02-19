@@ -51,7 +51,7 @@ const blogPosts: BlogPost[] = [
     readTime: '14 min'
   },
   {
-    slug: 'spotting-seo-spam',
+    slug: 'spotting-seo-spam-expanded',
     title: 'Your Site\'s SEO Needs Work (And Other Lies)',
     excerpt: 'That urgent email about your website\'s SEO problems? It\'s probably spam. Here\'s how to spot the real red flags.',
     category: 'webadmin',
