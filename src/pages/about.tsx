@@ -288,7 +288,7 @@ const AboutPage: React.FC = () => {
                 The Rebel Alliance
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-                Three rebels who escaped corporate lock-in hell to build tools that actually work. No committees, no BS.
+                Three rebels who escaped corporate lock-in hell to build tools that actually work. No committees, no BS. Just shipping products you can actually use.
               </p>
             </div>
 

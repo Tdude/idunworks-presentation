@@ -2,7 +2,11 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, Play, CheckCircle, Star } from 'lucide-react';
 
-const HeroSection: React.FC = () => {
+interface HeroSectionProps {
+  variant?: 'default' | 'wild';
+}
+
+const HeroSection: React.FC<HeroSectionProps> = ({ variant = 'default' }) => {
   const features = [
     'No meetings required',
     'Ships fast, breaks less',
@@ -10,12 +14,39 @@ const HeroSection: React.FC = () => {
     'Built by rebels'
   ];
 
+  const isWild = variant === 'wild';
+
   return (
-    <section className="relative min-h-screen flex items-center gradient-bg">
+    <section className={isWild ? 'relative min-h-screen flex items-center bg-gray-950' : 'relative min-h-screen flex items-center gradient-bg'}>
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -right-32 w-80 h-80 bg-primary-200/30 rounded-full blur-3xl animate-pulse-slow"></div>
-        <div className="absolute -bottom-32 -left-32 w-64 h-64 bg-accent-200/30 rounded-full blur-3xl animate-pulse-slow" style={{animationDelay: '1s'}}></div>
+        <div
+          className={
+            isWild
+              ? 'absolute -top-56 -right-56 w-[520px] h-[520px] bg-primary-500/20 rounded-full blur-3xl'
+              : 'absolute -top-40 -right-32 w-80 h-80 bg-primary-200/30 rounded-full blur-3xl animate-pulse-slow'
+          }
+        ></div>
+        <div
+          className={
+            isWild
+              ? 'absolute -bottom-56 -left-56 w-[520px] h-[520px] bg-accent-500/15 rounded-full blur-3xl'
+              : 'absolute -bottom-32 -left-32 w-64 h-64 bg-accent-200/30 rounded-full blur-3xl animate-pulse-slow'
+          }
+          style={isWild ? undefined : { animationDelay: '1s' }}
+        ></div>
+
+        {isWild && (
+          <>
+            <div className="absolute inset-0 opacity-[0.22] mix-blend-soft-light">
+              <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.06)_1px,transparent_1px)] bg-[size:40px_40px]" />
+            </div>
+            <div className="absolute left-1/2 top-24 h-24 w-[1200px] -translate-x-1/2 -skew-y-6 bg-gradient-to-r from-transparent via-primary-500/25 to-transparent" />
+            <div className="absolute left-1/2 bottom-28 h-32 w-[1200px] -translate-x-1/2 skew-y-6 bg-gradient-to-r from-transparent via-accent-500/20 to-transparent" />
+            <div className="absolute top-20 left-10 h-24 w-24 rotate-12 rounded-3xl border border-primary-500/30 bg-primary-500/10" />
+            <div className="absolute bottom-24 right-12 h-28 w-28 -rotate-6 rounded-full border border-accent-500/25 bg-accent-500/10" />
+          </>
+        )}
       </div>
 
       <div className="container-max relative">
@@ -24,22 +55,22 @@ const HeroSection: React.FC = () => {
             {/* Content */}
             <div className="space-y-8 animate-slide-up">
               {/* Badge */}
-              <div className="inline-flex items-center px-4 py-2 rounded-full bg-red-100 dark:bg-red-900/30 border border-red-200 dark:border-red-700/50">
+              <div className={isWild ? 'inline-flex items-center px-4 py-2 rounded-full bg-gray-900/60 border border-red-500/30' : 'inline-flex items-center px-4 py-2 rounded-full bg-red-100 dark:bg-red-900/30 border border-red-200 dark:border-red-700/50'}>
                 <Star className="w-4 h-4 text-red-600 dark:text-red-400 mr-2" />
-                <span className="text-sm font-medium text-red-700 dark:text-red-300">
-                  Escaped Corporate lock-in hell? You're in the right place.
+                <span className={isWild ? 'text-sm font-medium text-red-200' : 'text-sm font-medium text-red-700 dark:text-red-300'}>
+                  Want to escape corporate lock-in hell? You're in the right place.
                 </span>
               </div>
 
               {/* Main Headline */}
               <div className="space-y-4">
-                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 dark:text-white leading-tight">
+                <h1 className={isWild ? 'font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight tracking-[-0.03em]' : 'text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 dark:text-white leading-tight'}>
                   Remember Building
                   <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-600">
                     Things That Mattered?
                   </span>
                 </h1>
-                <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl leading-relaxed">
+                <p className={isWild ? 'text-xl text-gray-200/80 max-w-2xl leading-relaxed' : 'text-xl text-gray-600 dark:text-gray-300 max-w-2xl leading-relaxed'}>
                   Yeah, us too. Tibbe and Brett spent years in corporate dungeons building "solutions" nobody wanted. 
                   Then we broke out and started building tools for rebels like us. No BS. No committees. Just code that works.
                 </p>
@@ -50,7 +81,7 @@ const HeroSection: React.FC = () => {
                 {features.map((feature, index) => (
                   <div key={feature} className="flex items-center space-x-2" style={{animationDelay: `${index * 0.1}s`}}>
                     <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
-                    <span className="text-gray-700 dark:text-gray-300 text-sm font-medium">
+                    <span className={isWild ? 'text-gray-200/80 text-sm font-medium' : 'text-gray-700 dark:text-gray-300 text-sm font-medium'}>
                       {feature}
                     </span>
                   </div>
@@ -72,16 +103,16 @@ const HeroSection: React.FC = () => {
               {/* Social Proof */}
               <div className="flex items-center space-x-6 pt-4">
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-gray-900 dark:text-white">15+</div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400">Years Coding</div>
+                  <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>20+</div>
+                  <div className={isWild ? 'text-sm text-gray-200/70' : 'text-sm text-gray-600 dark:text-gray-400'}>Years Coding</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-gray-900 dark:text-white">0</div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400">VC Money</div>
+                  <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>0</div>
+                  <div className={isWild ? 'text-sm text-gray-200/70' : 'text-sm text-gray-600 dark:text-gray-400'}>VC Money</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-gray-900 dark:text-white">∞</div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400">Passion Projects</div>
+                  <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>∞</div>
+                  <div className={isWild ? 'text-sm text-gray-200/70' : 'text-sm text-gray-600 dark:text-gray-400'}>Passion Projects</div>
                 </div>
               </div>
             </div>

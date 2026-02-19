@@ -41,13 +41,13 @@ const ContactPage: React.FC = () => {
     {
       icon: Phone,
       title: 'Call Us',
-      details: '+1 (555) 123-4567',
-      subtitle: 'Mon-Fri 9AM-6PM EST'
+      details: '+46 (72) 7150003',
+      subtitle: 'Mon-Fri 09.00-17.00 CET'
     },
     {
       icon: MapPin,
       title: 'Visit Us',
-      details: 'San Francisco, CA',
+      details: 'Stockholm, Sweden',
       subtitle: 'Remote-first company'
     },
     {

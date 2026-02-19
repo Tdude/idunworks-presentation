@@ -18,8 +18,13 @@ interface Capability {
   stats: { value: string; label: string }[];
 }
 
-const CapabilitiesSection: React.FC = () => {
+interface CapabilitiesSectionProps {
+  variant?: 'default' | 'wild';
+}
+
+const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({ variant = 'default' }) => {
   const [activeTab, setActiveTab] = useState('automation');
+  const isWild = variant === 'wild';
 
   const capabilities: Record<string, Capability> = {
     automation: {
@@ -107,24 +112,24 @@ const CapabilitiesSection: React.FC = () => {
   const ActiveIcon = activeCapability.icon;
 
   return (
-    <section className="section-padding gradient-bg">
+    <section className={isWild ? 'section-padding bg-gray-950' : 'section-padding gradient-bg'}>
       <div className="container-max">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
+          <h2 className={isWild ? 'font-display text-4xl sm:text-5xl font-bold text-white mb-6 tracking-[-0.02em]' : 'text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6'}>
             Platform
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-600">
               Capabilities
             </span>
           </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
+          <p className={isWild ? 'text-xl text-gray-200/80 leading-relaxed' : 'text-xl text-gray-600 dark:text-gray-300 leading-relaxed'}>
             Explore the powerful features that make our platform the choice for modern businesses.
           </p>
         </div>
 
         {/* Tab Navigation */}
         <div className="flex flex-wrap justify-center mb-12">
-          <div className="flex p-1 bg-white/50 dark:bg-gray-800/50 rounded-2xl backdrop-blur-sm border border-gray-200 dark:border-gray-700">
+          <div className={isWild ? 'flex p-1 bg-white/5 rounded-2xl backdrop-blur-sm border border-white/10' : 'flex p-1 bg-white/50 dark:bg-gray-800/50 rounded-2xl backdrop-blur-sm border border-gray-200 dark:border-gray-700'}>
             {tabs.map((tab) => {
               const TabIcon = tab.icon;
               return (
@@ -133,8 +138,8 @@ const CapabilitiesSection: React.FC = () => {
                   onClick={() => setActiveTab(tab.id)}
                   className={`flex items-center space-x-2 px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
                     activeTab === tab.id
-                      ? 'bg-white dark:bg-gray-700 text-primary-600 dark:text-primary-400 shadow-lg'
-                      : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200'
+                      ? (isWild ? 'bg-white/10 text-primary-300 shadow-lg' : 'bg-white dark:bg-gray-700 text-primary-600 dark:text-primary-400 shadow-lg')
+                      : (isWild ? 'text-gray-200/70 hover:text-white' : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200')
                   }`}
                 >
                   <TabIcon className="w-4 h-4" />
@@ -155,10 +160,10 @@ const CapabilitiesSection: React.FC = () => {
                 <ActiveIcon className="w-8 h-8 text-white" />
               </div>
               <div>
-                <h3 className="text-3xl font-bold text-gray-900 dark:text-white">
+                <h3 className={isWild ? 'font-display text-3xl font-bold text-white tracking-[-0.02em]' : 'text-3xl font-bold text-gray-900 dark:text-white'}>
                   {activeCapability.title}
                 </h3>
-                <p className="text-gray-600 dark:text-gray-300 mt-2">
+                <p className={isWild ? 'text-gray-200/75 mt-2' : 'text-gray-600 dark:text-gray-300 mt-2'}>
                   {activeCapability.description}
                 </p>
               </div>
@@ -169,7 +174,7 @@ const CapabilitiesSection: React.FC = () => {
               {activeCapability.features.map((feature, index) => (
                 <div key={index} className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700 dark:text-gray-300">{feature}</span>
+                  <span className={isWild ? 'text-gray-200/80' : 'text-gray-700 dark:text-gray-300'}>{feature}</span>
                 </div>
               ))}
             </div>
@@ -181,7 +186,7 @@ const CapabilitiesSection: React.FC = () => {
                   <div className="text-2xl sm:text-3xl font-bold text-primary-600 dark:text-primary-400">
                     {stat.value}
                   </div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400 font-medium">
+                  <div className={isWild ? 'text-sm text-gray-200/60 font-medium' : 'text-sm text-gray-600 dark:text-gray-400 font-medium'}>
                     {stat.label}
                   </div>
                 </div>
@@ -191,23 +196,23 @@ const CapabilitiesSection: React.FC = () => {
 
           {/* Visual */}
           <div className="relative">
-            <div className="glass-effect rounded-2xl p-8 shadow-2xl">
+            <div className={isWild ? 'rounded-2xl p-8 shadow-2xl backdrop-blur-sm bg-white/5 border border-white/10' : 'glass-effect rounded-2xl p-8 shadow-2xl'}>
               {/* Mock Interface Based on Active Tab */}
               {activeTab === 'automation' && (
                 <div className="space-y-6">
                   <div className="flex items-center justify-between">
-                    <h4 className="font-semibold text-gray-900 dark:text-white">Workflow Builder</h4>
+                    <h4 className={isWild ? 'font-semibold text-white' : 'font-semibold text-gray-900 dark:text-white'}>Workflow Builder</h4>
                     <div className="w-3 h-3 bg-green-400 rounded-full"></div>
                   </div>
                   <div className="space-y-3">
                     <div className="flex items-center space-x-3">
                       <div className="w-4 h-4 bg-blue-500 rounded"></div>
-                      <div className="h-0.5 bg-gray-300 flex-1"></div>
+                      <div className={isWild ? 'h-0.5 bg-white/15 flex-1' : 'h-0.5 bg-gray-300 flex-1'}></div>
                       <div className="w-4 h-4 bg-yellow-500 rounded"></div>
                     </div>
                     <div className="flex items-center space-x-3">
                       <div className="w-4 h-4 bg-green-500 rounded"></div>
-                      <div className="h-0.5 bg-gray-300 flex-1"></div>
+                      <div className={isWild ? 'h-0.5 bg-white/15 flex-1' : 'h-0.5 bg-gray-300 flex-1'}></div>
                       <div className="w-4 h-4 bg-purple-500 rounded"></div>
                     </div>
                   </div>
@@ -216,18 +221,18 @@ const CapabilitiesSection: React.FC = () => {
               
               {activeTab === 'analytics' && (
                 <div className="space-y-4">
-                  <h4 className="font-semibold text-gray-900 dark:text-white">Analytics Dashboard</h4>
+                  <h4 className={isWild ? 'font-semibold text-white' : 'font-semibold text-gray-900 dark:text-white'}>Analytics Dashboard</h4>
                   <div className="grid grid-cols-2 gap-3">
                     <div className="h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded opacity-80"></div>
                     <div className="h-12 bg-gradient-to-r from-green-500 to-blue-500 rounded opacity-60"></div>
                   </div>
-                  <div className="h-20 bg-gradient-to-t from-gray-200 to-transparent dark:from-gray-700 rounded"></div>
+                  <div className={isWild ? 'h-20 bg-gradient-to-t from-white/10 to-transparent rounded' : 'h-20 bg-gradient-to-t from-gray-200 to-transparent dark:from-gray-700 rounded'}></div>
                 </div>
               )}
               
               {activeTab === 'ai' && (
                 <div className="space-y-4">
-                  <h4 className="font-semibold text-gray-900 dark:text-white">AI Assistant</h4>
+                  <h4 className={isWild ? 'font-semibold text-white' : 'font-semibold text-gray-900 dark:text-white'}>AI Assistant</h4>
                   <div className="space-y-2">
                     <div className="flex justify-end">
                       <div className="bg-primary-500 text-white px-3 py-2 rounded-lg text-sm max-w-xs">
@@ -235,7 +240,7 @@ const CapabilitiesSection: React.FC = () => {
                       </div>
                     </div>
                     <div className="flex justify-start">
-                      <div className="bg-gray-200 dark:bg-gray-600 px-3 py-2 rounded-lg text-sm max-w-xs">
+                      <div className={isWild ? 'bg-white/10 px-3 py-2 rounded-lg text-sm max-w-xs text-gray-200/85' : 'bg-gray-200 dark:bg-gray-600 px-3 py-2 rounded-lg text-sm max-w-xs'}>
                         Based on the data, Q4 shows 23% growth...
                       </div>
                     </div>
@@ -245,15 +250,15 @@ const CapabilitiesSection: React.FC = () => {
               
               {activeTab === 'security' && (
                 <div className="space-y-4">
-                  <h4 className="font-semibold text-gray-900 dark:text-white">Security Center</h4>
+                  <h4 className={isWild ? 'font-semibold text-white' : 'font-semibold text-gray-900 dark:text-white'}>Security Center</h4>
                   <div className="grid grid-cols-2 gap-3">
-                    <div className="flex items-center space-x-2 p-2 bg-green-100 dark:bg-green-900/30 rounded">
+                    <div className={isWild ? 'flex items-center space-x-2 p-2 bg-green-900/20 border border-white/10 rounded' : 'flex items-center space-x-2 p-2 bg-green-100 dark:bg-green-900/30 rounded'}>
                       <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      <span className="text-xs">SSL Active</span>
+                      <span className={isWild ? 'text-xs text-gray-200/80' : 'text-xs'}>SSL Active</span>
                     </div>
-                    <div className="flex items-center space-x-2 p-2 bg-green-100 dark:bg-green-900/30 rounded">
+                    <div className={isWild ? 'flex items-center space-x-2 p-2 bg-green-900/20 border border-white/10 rounded' : 'flex items-center space-x-2 p-2 bg-green-100 dark:bg-green-900/30 rounded'}>
                       <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      <span className="text-xs">MFA Enabled</span>
+                      <span className={isWild ? 'text-xs text-gray-200/80' : 'text-xs'}>MFA Enabled</span>
                     </div>
                   </div>
                 </div>

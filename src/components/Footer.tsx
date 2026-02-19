@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Github, Twitter, Linkedin, Mail, Globe } from 'lucide-react';
 
 const Footer: React.FC = () => {
@@ -52,7 +53,7 @@ const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+    <footer className="bg-gray-950 border-t border-white/10">
       <div className="container-max">
         <div className="px-4 sm:px-6 lg:px-8 py-12">
           {/* Main Footer Content */}
@@ -60,14 +61,19 @@ const Footer: React.FC = () => {
             {/* Brand Column */}
             <div className="lg:col-span-2">
               <Link href="/" className="flex items-center space-x-2 mb-4">
-                <div className="w-8 h-8 bg-gradient-to-br from-primary-500 to-accent-500 rounded-lg flex items-center justify-center">
-                  <span className="text-white font-bold text-sm">I</span>
+                <div className="w-24 h-24 bg-gradient-to-br from-phosphor-400 to-phosphor-600 rounded-2xl flex items-center justify-center shadow-[0_0_0_1px_rgba(0,255,26,0.18),0_0_28px_rgba(0,255,26,0.10)]">
+                  <Image
+                    src="/images/logo-idunworks.svg"
+                    alt="Idunworks logo"
+                    width={68}
+                    height={68}
+                  />
                 </div>
-                <span className="text-xl font-bold text-gray-900 dark:text-white">
+                <span className="text-xl font-bold text-phosphor-200 crt-glow">
                   Idunworks
                 </span>
               </Link>
-              <p className="text-gray-600 dark:text-gray-400 text-sm mb-6 max-w-md">
+              <p className="text-gray-200/60 text-sm mb-6 max-w-md">
                 Revolutionizing how modern businesses operate with our cutting-edge platform. 
                 Streamline operations, boost productivity, and scale efficiently.
               </p>
@@ -80,7 +86,7 @@ const Footer: React.FC = () => {
                     <a
                       key={social.name}
                       href={social.href}
-                      className="text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors duration-200"
+                      className="text-gray-200/50 hover:text-phosphor-200 hover:crt-glow transition-colors duration-200"
                       aria-label={social.name}
                     >
                       <Icon size={20} />
@@ -93,7 +99,7 @@ const Footer: React.FC = () => {
             {/* Footer Links */}
             {footerLinks.map((section) => (
               <div key={section.title}>
-                <h3 className="text-sm font-semibold text-gray-900 dark:text-white uppercase tracking-wider mb-4">
+                <h3 className="text-sm font-semibold text-phosphor-200 uppercase tracking-wider mb-4">
                   {section.title}
                 </h3>
                 <ul className="space-y-3">
@@ -101,7 +107,7 @@ const Footer: React.FC = () => {
                     <li key={link.name}>
                       <Link
                         href={link.href}
-                        className="text-sm text-gray-600 dark:text-gray-400 hover:text-primary-600 dark:hover:text-primary-400 transition-colors duration-200"
+                        className="text-sm text-gray-200/60 hover:text-phosphor-200 hover:crt-glow transition-colors duration-200"
                       >
                         {link.name}
                       </Link>
@@ -113,13 +119,13 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Newsletter Signup */}
-          <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
+          <div className="mt-12 pt-8 border-t border-white/10">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between">
               <div className="mb-4 md:mb-0">
-                <h3 className="text-sm font-semibold text-gray-900 dark:text-white mb-2">
+                <h3 className="text-sm font-semibold text-phosphor-200 mb-2">
                   Stay updated
                 </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">
+                <p className="text-sm text-gray-200/60">
                   Get the latest news and updates delivered to your inbox.
                 </p>
               </div>
@@ -127,9 +133,9 @@ const Footer: React.FC = () => {
                 <input
                   type="email"
                   placeholder="Enter your email"
-                  className="flex-1 min-w-0 px-4 py-2 text-sm bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded-l-md focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none"
+                  className="flex-1 min-w-0 px-4 py-2 text-sm bg-white/5 border border-white/10 rounded-l-md focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none text-gray-100"
                 />
-                <button className="px-4 py-2 bg-primary-600 hover:bg-primary-700 text-white text-sm font-medium rounded-r-md transition-colors duration-200">
+                <button className="px-4 py-2 bg-phosphor-500 hover:bg-phosphor-400 text-gray-950 text-sm font-medium rounded-r-md transition-colors duration-200 shadow-[0_0_0_1px_rgba(0,255,26,0.18),0_0_22px_rgba(0,255,26,0.10)]">
                   Subscribe
                 </button>
               </div>
@@ -137,12 +143,12 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Bottom Bar */}
-          <div className="mt-8 pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col md:flex-row md:items-center md:justify-between">
-            <p className="text-sm text-gray-600 dark:text-gray-400">
+          <div className="mt-8 pt-8 border-t border-white/10 flex flex-col md:flex-row md:items-center md:justify-between">
+            <p className="text-sm text-gray-200/60">
               © {currentYear} Idunworks. All rights reserved.
             </p>
             <div className="mt-4 md:mt-0 flex items-center space-x-4">
-              <div className="flex items-center space-x-2 text-sm text-gray-600 dark:text-gray-400">
+              <div className="flex items-center space-x-2 text-sm text-gray-200/60">
                 <Globe size={16} />
                 <span>Built with ❤️ globally</span>
               </div>

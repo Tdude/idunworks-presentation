@@ -1,14 +1,20 @@
 import React from 'react';
 
-const EscapeTimelineSection: React.FC = () => {
+interface EscapeTimelineSectionProps {
+  variant?: 'default' | 'wild';
+}
+
+const EscapeTimelineSection: React.FC<EscapeTimelineSectionProps> = ({ variant = 'default' }) => {
+  const isWild = variant === 'wild';
+
   return (
-    <section className="py-20 bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800">
+    <section className={isWild ? 'py-20 bg-gray-950' : 'py-20 bg-gradient-to-b from-gray-50 to-white dark:from-gray-900 dark:to-gray-800'}>
       <div className="container-max">
         <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
+          <h2 className={isWild ? 'font-display text-4xl sm:text-5xl font-bold text-white mb-6 tracking-[-0.02em]' : 'text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6'}>
             The Great Corporate Escape
           </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+          <p className={isWild ? 'text-xl text-gray-200/80 max-w-3xl mx-auto' : 'text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto'}>
             Every rebel's journey looks different, but the destination is the same: building things that matter.
           </p>
         </div>
@@ -101,7 +107,7 @@ const EscapeTimelineSection: React.FC = () => {
         </div>
         
         <div className="text-center mt-12">
-          <p className="text-lg text-gray-600 dark:text-gray-300 font-style-italic">
+          <p className={isWild ? 'text-lg text-gray-200/70 italic' : 'text-lg text-gray-600 dark:text-gray-300 font-style-italic'}>
             "Every rebel's journey looks different, but the destination is the same: building things that matter."
           </p>
         </div>

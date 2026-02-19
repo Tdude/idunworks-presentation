@@ -55,11 +55,24 @@ module.exports = {
           700: '#15803d',
           800: '#166534',
           900: '#14532d',
+        },
+        phosphor: {
+          50: '#eaffe9',
+          100: '#c8ffc6',
+          200: '#8eff91',
+          300: '#4dff5a',
+          400: '#1dff2e',
+          500: '#00ff1a',
+          600: '#00d916',
+          700: '#00a812',
+          800: '#007d0e',
+          900: '#045f0f',
         }
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
+        display: ['Unbounded', 'Inter', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',

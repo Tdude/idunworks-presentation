@@ -11,7 +11,13 @@ interface Testimonial {
   companySize: string;
 }
 
-const TestimonialsSection: React.FC = () => {
+interface TestimonialsSectionProps {
+  variant?: 'default' | 'wild';
+}
+
+const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ variant = 'default' }) => {
+  const isWild = variant === 'wild';
+
   const testimonials: Testimonial[] = [
     {
       content: "Idunworks transformed our entire operation. We've seen a 300% increase in productivity and our team loves the intuitive interface. It's exactly what we needed to scale efficiently.",
@@ -70,41 +76,41 @@ const TestimonialsSection: React.FC = () => {
   ];
 
   return (
-    <section className="section-padding bg-white dark:bg-gray-900">
+    <section className={isWild ? 'section-padding bg-gray-950' : 'section-padding bg-white dark:bg-gray-900'}>
       <div className="container-max">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
+          <h2 className={isWild ? 'font-display text-4xl sm:text-5xl font-bold text-white mb-6 tracking-[-0.02em]' : 'text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6'}>
             Trusted by
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-600">
               Industry Leaders
             </span>
           </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
+          <p className={isWild ? 'text-xl text-gray-200/80 leading-relaxed' : 'text-xl text-gray-600 dark:text-gray-300 leading-relaxed'}>
             See what our customers say about transforming their businesses with our platform.
           </p>
         </div>
 
         {/* Stats Bar */}
-        <div className="flex justify-center items-center space-x-8 mb-16 p-6 glass-effect rounded-2xl max-w-4xl mx-auto">
+        <div className={isWild ? 'flex justify-center items-center space-x-8 mb-16 p-6 rounded-2xl max-w-4xl mx-auto backdrop-blur-sm bg-white/5 border border-white/10' : 'flex justify-center items-center space-x-8 mb-16 p-6 glass-effect rounded-2xl max-w-4xl mx-auto'}>
           <div className="text-center">
             <div className="flex justify-center mb-2">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
               ))}
             </div>
-            <div className="text-2xl font-bold text-gray-900 dark:text-white">4.9/5</div>
-            <div className="text-sm text-gray-600 dark:text-gray-400">Average Rating</div>
+            <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>4.9/5</div>
+            <div className={isWild ? 'text-sm text-gray-200/60' : 'text-sm text-gray-600 dark:text-gray-400'}>Average Rating</div>
           </div>
-          <div className="w-px h-16 bg-gray-200 dark:bg-gray-700"></div>
+          <div className={isWild ? 'w-px h-16 bg-white/10' : 'w-px h-16 bg-gray-200 dark:bg-gray-700'}></div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-gray-900 dark:text-white">10,000+</div>
-            <div className="text-sm text-gray-600 dark:text-gray-400">Happy Customers</div>
+            <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>10,000+</div>
+            <div className={isWild ? 'text-sm text-gray-200/60' : 'text-sm text-gray-600 dark:text-gray-400'}>Happy Customers</div>
           </div>
-          <div className="w-px h-16 bg-gray-200 dark:bg-gray-700"></div>
+          <div className={isWild ? 'w-px h-16 bg-white/10' : 'w-px h-16 bg-gray-200 dark:bg-gray-700'}></div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-gray-900 dark:text-white">50+</div>
-            <div className="text-sm text-gray-600 dark:text-gray-400">Countries</div>
+            <div className={isWild ? 'text-2xl font-bold text-white' : 'text-2xl font-bold text-gray-900 dark:text-white'}>50+</div>
+            <div className={isWild ? 'text-sm text-gray-200/60' : 'text-sm text-gray-600 dark:text-gray-400'}>Countries</div>
           </div>
         </div>
 
@@ -113,12 +119,22 @@ const TestimonialsSection: React.FC = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="relative p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              className={
+                isWild
+                  ? 'relative p-8 rounded-2xl border border-white/10 bg-gray-900/50 hover:bg-gray-900/70 hover:border-primary-500/30 hover:shadow-[0_0_0_1px_rgba(34,197,94,0.18),0_24px_60px_-24px_rgba(0,0,0,0.8)] hover:-translate-y-1 transition-all duration-300 overflow-hidden'
+                  : 'relative p-8 bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 hover:shadow-xl hover:-translate-y-1 transition-all duration-300'
+              }
               style={{ animationDelay: `${index * 0.1}s` }}
             >
+              {isWild && (
+                <div className="pointer-events-none absolute inset-0 opacity-[0.16] mix-blend-soft-light">
+                  <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.10)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.07)_1px,transparent_1px)] bg-[size:48px_48px]" />
+                </div>
+              )}
+
               {/* Quote Icon */}
               <div className="absolute top-4 right-4">
-                <Quote className="w-6 h-6 text-primary-300 dark:text-primary-700" />
+                <Quote className={isWild ? 'w-6 h-6 text-primary-500/60' : 'w-6 h-6 text-primary-300 dark:text-primary-700'} />
               </div>
 
               {/* Rating */}
@@ -129,7 +145,7 @@ const TestimonialsSection: React.FC = () => {
               </div>
 
               {/* Content */}
-              <p className="text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+              <p className={isWild ? 'text-gray-200/80 mb-6 leading-relaxed' : 'text-gray-700 dark:text-gray-300 mb-6 leading-relaxed'}>
                 "{testimonial.content}"
               </p>
 
@@ -139,23 +155,23 @@ const TestimonialsSection: React.FC = () => {
                   {testimonial.avatar}
                 </div>
                 <div>
-                  <div className="font-semibold text-gray-900 dark:text-white">
+                  <div className={isWild ? 'font-semibold text-white' : 'font-semibold text-gray-900 dark:text-white'}>
                     {testimonial.author}
                   </div>
-                  <div className="text-sm text-gray-600 dark:text-gray-400">
+                  <div className={isWild ? 'text-sm text-gray-200/60' : 'text-sm text-gray-600 dark:text-gray-400'}>
                     {testimonial.role}
                   </div>
                   <div className="text-sm font-medium text-primary-600 dark:text-primary-400">
                     {testimonial.company}
                   </div>
-                  <div className="text-xs text-gray-500 dark:text-gray-500">
+                  <div className={isWild ? 'text-xs text-gray-200/50' : 'text-xs text-gray-500 dark:text-gray-500'}>
                     {testimonial.companySize}
                   </div>
                 </div>
               </div>
 
               {/* Hover Effect */}
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-primary-500/5 to-accent-500/5 opacity-0 hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+              <div className={isWild ? 'absolute inset-0 rounded-2xl bg-gradient-to-r from-primary-500/10 to-accent-500/10 opacity-0 hover:opacity-100 transition-opacity duration-300 pointer-events-none' : 'absolute inset-0 rounded-2xl bg-gradient-to-r from-primary-500/5 to-accent-500/5 opacity-0 hover:opacity-100 transition-opacity duration-300 pointer-events-none'}></div>
             </div>
           ))}
         </div>
