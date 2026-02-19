@@ -76,6 +76,15 @@ const blogPosts: BlogPost[] = [
     author: 'Tibbe & Brett',
     publishedAt: '2026-02-19',
     readTime: '10 min'
+  },
+  {
+    slug: 'what-happened-to-wordpress',
+    title: 'What Happened to WordPress?',
+    excerpt: 'How WordPress went from a simple blogging platform to a corporate-controlled ecosystem designed to lock in unknowing customers.',
+    category: 'webadmin',
+    author: 'Tibbe & Brett',
+    publishedAt: '2026-02-19',
+    readTime: '15 min'
   }
 ];
 
@@ -108,7 +117,7 @@ const BlogPage: React.FC = () => {
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
                 Real expertise from developers who've been in the trenches. No generic tutorials, 
-                no rehashed Stack Overflow answers. Just hard-won knowledge that actually helps.
+                no rehashed Stack Overflow answers. Just hard-won knowledge from 15+ years of building (and escaping) corporate platforms.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
                 <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-sm font-medium">
@@ -118,7 +127,10 @@ const BlogPage: React.FC = () => {
                   Security Insights
                 </span>
                 <span className="px-4 py-2 bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
-                  Lessons Learned
+                  Platform Escape Stories
+                </span>
+                <span className="px-4 py-2 bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 rounded-full text-sm font-medium">
+                  Corporate Survival
                 </span>
               </div>
             </div>
