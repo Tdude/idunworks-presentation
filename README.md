@@ -29,7 +29,7 @@ A modern, responsive website showcasing the Idunworks platform's capabilities. B
 1. Clone the repository
 2. Navigate to the project directory:
    ```bash
-   cd DOCKER/idunworks.com
+   cd DOCKER/idunworks-presentation
    ```
 
 3. Start the development environment:
