@@ -189,16 +189,16 @@ const WordPressPost: React.FC = () => {
                 
                 <p>When confronted, WordPress defenders use the same playbook:</p>
 
-                <p><strong>"It's still open source!"</strong><br>
+                <p><strong>"It's still open source!"</strong><br />
                 Technically true. But try using core WordPress without commercial plugins and hosting. You can't build anything modern.</p>
 
-                <p><strong>"The community builds everything!"</strong><br>
+                <p><strong>"The community builds everything!"</strong><br />
                 The "community" is overwhelmingly commercial vendors extracting rent.</p>
 
-                <p><strong>"You can always switch!"</strong><br>
+                <p><strong>"You can always switch!"</strong><br />
                 To what? After years of Gutenberg blocks, premium themes, and plugin dependencies, migration costs more than staying trapped.</p>
 
-                <p><strong>"It's democratizing!"</strong><br>
+                <p><strong>"It's democratizing!"</strong><br />
                 Democratizing what? The ability to pay monthly subscriptions to multiple vendors?</p>
 
                 <h2>Why This Matters</h2>
