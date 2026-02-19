@@ -62,8 +62,8 @@ const HomeWildPage: React.FC = () => {
 
             <div className="relative">
               <div className="pointer-events-none absolute inset-0">
-                <div className="absolute -top-10 left-8 h-20 w-20 rotate-12 rounded-2xl border border-primary-500/30 bg-primary-500/10 blur-[0.5px]" />
-                <div className="absolute top-6 right-10 h-28 w-28 -rotate-6 rounded-full border border-accent-500/20 bg-accent-500/10 blur-[0.5px]" />
+                <div className="absolute -top-10 left-8 h-20 w-20 rotate-12 rounded-2xl border border-primary-500/30 bg-primary-500/50 blur-2xl" />
+                <div className="absolute top-6 right-10 h-28 w-28 -rotate-6 rounded-full border border-accent-500/20 bg-accent-500/50 blur-3xl" />
               </div>
               <FeaturesSection variant="wild" />
             </div>

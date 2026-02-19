@@ -1,17 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 500 500" fill="#fff">
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 500 500">
   <!-- Generator: Adobe Illustrator 30.1.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 136)  -->
   <defs>
     <style>
-      .st0 {
-        fill: #fff;
+
+      path {
+        stroke: rgba(150, 150, 150, 0.75);
+        stroke-width: 1px;
+        vector-effect: non-scaling-stroke;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        paint-order: stroke fill;
+      }
+
+      .eyelid {
+        fill: #ffffff; /* match head color */
+        transform-box: fill-box;
+        transform-origin: 50% 100%;
+        transform: scaleY(1);
+        animation: blink 10s infinite ease-in-out;
+      }
+
+      @keyframes blink {
+        0%, 85.5% { transform: scaleY(1); }      /* open */
+
+        86% { transform: scaleY(0.88); }       /* pre-squint */
+        86.5% { transform: scaleY(0); }          /* closed */
+        87% { transform: scaleY(0.92); }       /* opening */
+        87.5% { transform: scaleY(1); }          /* open */
+
+        88% { transform: scaleY(0.88); }       /* pre-squint */
+        88.5% { transform: scaleY(0); }          /* closed */
+        89% { transform: scaleY(0.92); }       /* opening */
+        90%, 100% { transform: scaleY(1); }    /* open */
       }
     </style>
   </defs>
   <path id="head" d="M291.1,279c-46,14.5-124,4.3-137.4-28.3-13.4-32.7,8.6-62.5,8.6-62.5,0,0-22.9-57.1-36.5-114.3,0,0,25-3.5,73.4,82,0,0,61.7-12.3,81.3-7.2,0,0,26.8-88.4,51.9-92.1,0,0-2.9,105.3-8.6,108.3,0,0,84.5,77.1-32.7,114.1h0Z"/>
   <g id="eyewhites">
-    <path id="left" class="st0" d="M177.6,239.1s-3-51.1,42.7-24.9c23.1,13.3-12.4,49.2-42.7,24.9Z"/>
-    <path id="right" class="st0" d="M271.9,218s4.3-11.5,16.2-19c11.3-7.2,30.1-11.1,34.8,13.4,6.4,34-47.6,22-50.9,5.6h0Z"/>
+    <path id="left" class="eyelid" d="M177.6,239.1s-3-51.1,42.7-24.9c23.1,13.3-12.4,49.2-42.7,24.9Z"/>
+    <path id="right" class="eyelid" d="M271.9,218s4.3-11.5,16.2-19c11.3-7.2,30.1-11.1,34.8,13.4,6.4,34-47.6,22-50.9,5.6h0Z"/>
   </g>
   <g id="pupils">
     <path d="M202.2,212.2c4.5,4.4,8.2,9,10.8,13.9,1.6,3.4,2.6,6.9,3.4,10.5.2,1.6.8,3,.9,5.2-6.9.8-13.5-2-17.6-6.2-6.5-6.9-6.6-18,2.6-23.4h0Z"/>

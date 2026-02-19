@@ -41,10 +41,10 @@ const HeroSection: React.FC<HeroSectionProps> = ({ variant = 'default' }) => {
             <div className="absolute inset-0 opacity-[0.22] mix-blend-soft-light">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.06)_1px,transparent_1px)] bg-[size:40px_40px]" />
             </div>
-            <div className="absolute left-1/2 top-24 h-24 w-[1200px] -translate-x-1/2 -skew-y-6 bg-gradient-to-r from-transparent via-primary-500/25 to-transparent" />
-            <div className="absolute left-1/2 bottom-28 h-32 w-[1200px] -translate-x-1/2 skew-y-6 bg-gradient-to-r from-transparent via-accent-500/20 to-transparent" />
-            <div className="absolute top-20 left-10 h-24 w-24 rotate-12 rounded-3xl border border-primary-500/30 bg-primary-500/10" />
-            <div className="absolute bottom-24 right-12 h-28 w-28 -rotate-6 rounded-full border border-accent-500/25 bg-accent-500/10" />
+            <div className="absolute left-1/2 top-24 h-24 w-[1200px] -translate-x-1/2 -skew-y-6 bg-gradient-to-r from-transparent via-primary-500/25 to-transparent blur-3xl" />
+            <div className="absolute left-1/2 bottom-28 h-32 w-[1200px] -translate-x-1/2 skew-y-6 bg-gradient-to-r from-transparent via-accent-500/20 to-transparent blur-3xl" />
+            <div className="absolute top-20 left-10 h-24 w-24 rotate-12 rounded-3xl border border-primary-500/30 bg-primary-500/10 blur-3xl" />
+            <div className="absolute bottom-24 right-12 h-28 w-28 -rotate-6 rounded-full border border-accent-500/25 bg-accent-500/10 blur-3xl" />
           </>
         )}
       </div>

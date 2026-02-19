@@ -53,7 +53,7 @@ const FastAPIServerSetupPost: React.FC = () => {
               {/* Content */}
               <div className="prose prose-lg dark:prose-invert max-w-none">
 
-                <p>I still remember the day I hit that fatal button and wiped out an entire year's worth of posts on my old site. I'd been cleaning up the dashboard, archiving drafts, deleting spam comments—and in a rush, I selected the wrong batch. One confirmation click later, and poof: almost twelve months of carefully written articles, personal stories like my deceased father's biography which was very emotional for me, gone. No trash bin safety net, no easy restore. My stomach dropped like I'd lost part of my own history...which I actually had. I spent hours digging through backups (thankfully partial ones existed), scraping old caches, and recreating what I could from memory and screenshots. But so much was irrecoverable. Nuances, exact wording, the raw snapshots of where my thinking was at the time. That gut-wrenching regret taught me something digital tools should never let us forget: mistakes happen, and the best systems don't let them become permanent scars—they give you the power to take them back.</p>
+                <p>I still remember the day I hit that fatal button and wiped out an entire year's worth of posts on my old site. I'd been cleaning up the dashboard, archiving drafts, deleting spam comments—and in a rush, I selected the wrong batch. One confirmation click later, and poof: almost twelve months of carefully written articles, personal stories, like my deceased father's biography which was very emotional for me, gone. No trash bin safety net, no easy restore. My stomach dropped like I'd lost part of my own history...which I actually had. I spent hours digging through backups (thankfully partial ones existed), scraping old caches, and recreating what I could from memory and screenshots. But so much was irrecoverable. Nuances, feelings in exact wording, the raw snapshots of where my thinking was at the time. That gut-wrenching regret taught me something digital tools should never let us forget: mistakes happen, and the best systems don't let them become permanent scars! Instead, they give you the power to take them back.</p>
                 
                 <p>In real life, we rarely get do-overs for big deletions. Words spoken, relationships strained, opportunities missed—once gone, they're etched in. But in content creation, we have the chance to build forgiveness right into the system. That's exactly why in our CMS, undo isn't limited to small edits. It's comprehensive: it covers page layouts, text changes, media uploads, bulk actions, and even publishing or deletion steps. Accidentally nuke a year's content? Cmd+Z (or our deep undo stack) steps you back through every move, often far beyond a single session. We've designed it so you can recover from those heart-stopping "oh no" moments without panic or permanent loss.</p>
 
@@ -93,7 +93,7 @@ const FastAPIServerSetupPost: React.FC = () => {
                       Try our CMS with undo built in.
                     </h3>
                     <p className="text-gray-600 dark:text-gray-300 mb-4">
-                      We help companies levarage their digital assets. What does that even mean? Undo! Undo! Undo!
+                      We help companies levarage their digital assets. Did you really write that? What does that even mean? Undo! Undo! Undo!
                     </p>
                     <Link href="/contact" className="btn-primary inline-block">
                       Undo Today
@@ -106,7 +106,7 @@ const FastAPIServerSetupPost: React.FC = () => {
               <footer className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
                 <div className="flex items-center justify-between">
                   <div className="text-sm text-gray-600 dark:text-gray-400">
-                    Making content management more human, without regrets.
+                    Making content management more human, without (the) regrets.
                   </div>
                   <Link
                     href="/blog"

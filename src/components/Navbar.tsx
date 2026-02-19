@@ -42,22 +42,19 @@ const Navbar: React.FC = () => {
       isScrolled ? 'glass-effect shadow-lg dark:border-b dark:border-white/10' : 'bg-transparent'
     }`}>
       <div className="container-max">
-        <div className="relative flex items-center justify-between h-24 px-4 sm:px-6 lg:px-8">
+        <div className="relative flex items-center justify-between h-36 px-4 sm:px-6 lg:px-8">
           {/* Logo */}
           <div className="flex items-center">
             <Link href="/" className="flex items-center space-x-2">
-              <div className="w-24 h-24 bg-gradient-to-br from-phosphor-400 to-phosphor-600 rounded-2xl flex items-center justify-center shadow-[0_0_0_1px_rgba(0,255,26,0.18),0_0_28px_rgba(0,255,26,0.10)]">
-                <Image
-                  src="/images/logo-idunworks.svg"
-                  alt="Idunworks logo"
-                  width={68}
-                  height={68}
-                  priority
-                />
-              </div>
-              <span className="text-xl font-bold text-gray-900 dark:text-phosphor-200 crt-glow">
-                Idunworks
-              </span>
+              <Image
+                src="/images/logo-idunworks.svg"
+                alt="Idunworks logo"
+                width={150}
+                height={150}
+                priority
+                className="dark:invert dark:brightness-200"
+              />
+
             </Link>
           </div>
 

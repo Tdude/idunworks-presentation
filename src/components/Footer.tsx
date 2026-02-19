@@ -61,12 +61,14 @@ const Footer: React.FC = () => {
             {/* Brand Column */}
             <div className="lg:col-span-2">
               <Link href="/" className="flex items-center space-x-2 mb-4">
-                <div className="w-24 h-24 bg-gradient-to-br from-phosphor-400 to-phosphor-600 rounded-2xl flex items-center justify-center shadow-[0_0_0_1px_rgba(0,255,26,0.18),0_0_28px_rgba(0,255,26,0.10)]">
+                <div className="w-24 h-24  flex items-center justify-center shadow-[0_0_0_1px_rgba(0,255,26,0.08),0_0_28px_rgba(0,255,26,0.20)]">
                   <Image
                     src="/images/logo-idunworks.svg"
                     alt="Idunworks logo"
-                    width={68}
-                    height={68}
+                    width={150}
+                    height={150}
+                    priority
+                    className="dark:invert dark:brightness-200"
                   />
                 </div>
                 <span className="text-xl font-bold text-phosphor-200 crt-glow">
@@ -89,7 +91,7 @@ const Footer: React.FC = () => {
                       className="text-gray-200/50 hover:text-phosphor-200 hover:crt-glow transition-colors duration-200"
                       aria-label={social.name}
                     >
-                      <Icon size={20} />
+                      <Icon size={32} />
                     </a>
                   );
                 })}
