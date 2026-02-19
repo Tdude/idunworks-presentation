@@ -70,7 +70,7 @@ const DockerExplainedPost: React.FC = () => {
                   <li>Once you had something that at least built, copy the artifacts (C binaries, PHP files, configs, shared libs…) to a shared network drive or jump host.</li>
                   <li>Double-click (or ssh + ./) <strong>the infamous batch/PowerShell script</strong> that would:</li>
                   <ul>
-                    <li>SSH (or psexec, or whatever horror we were using that week) into ~4 production servers in parallel. At least we were lean...</li>
+                    <li>SSH (or psexec, or whatever horror we were using that week) into ~4+4 production servers in parallel. At least we were lean...</li>
                     <li>rsync / scp / copy the new files everywhere</li>
                     <li>kill -9 every running process that looked remotely related (no graceful shutdown, obviously)</li>
                     <li>Start the new C daemon, restart Apache/Nginx/PHP-FPM, reload cron jobs, bounce the message queue workers… all at once, across every server</li>
@@ -78,18 +78,18 @@ const DockerExplainedPost: React.FC = () => {
                   <li>Immediately start tailing logs on five different machines because <em>something</em> was guaranteed to be broken.</li>
                   <li>Spend the next 1–4 hours debugging why:</li>
                   <ul>
-                    <li>One PHP page 500s only on server #7 (different php.ini? missing extension?)</li>
-                    <li>The C service segfaults immediately on server #3 and #11 (valgrind? lol no time)</li>
+                    <li>One PHP page 500s only on server #3 (different php.ini? missing extension?) Other team's test with "no side effects"?</li>
+                    <li>The C service segfaults immediately on server #1 and #3 (valgrind? lol no time)</li>
                     <li>Two servers are still running the old binary because ssh hung / timeout / firewall burp</li>
                     <li>Some shared library version mismatch appeared only after the restart</li>
                     <li>CPU spikes to 100% because we now have two copies of the same daemon running (killall didn’t catch everything)</li>
                   </ul>
-                  <li>Roll back by running <em>the same batch script</em> but pointing at the previous folder (assuming someone actually remembered to keep the previous build around…)</li>
+                  <li>Roll back by running <em>the same batch script</em> but pointing at the previous folder (assuming someone actually remembered to keep the previous build around…) We were manual...</li>
                   <li>Repeat at 2 a.m. because daytime deploys were “too risky for the business”. Fridays were too risky for the business. Afternoons were too risky for the business.</li>
                 </ol>
 
-                <p>If you're anything like me, you would be <i>laughing your ass off</i> at those memories right now. But it wasn't funny at the time.</p>
-                
+                <p>If you're anything like me, you would be <i>laughing your ass off</i> at those memories right now. But it wasn't funny at the time. And yes, we weren't that bad...but someone's gotta tell the story, right?</p>
+
                 <p>Containerisation, proper CI/CD, blue-green or even just staging environments felt like science fiction back then. We were living in the stone age of deployment — and the stones were on fire.</p>
 
                 <p>I wish I was exaggerating. We tried to automate the deployment process, but it still took a dedicated "deployment day" every two weeks because it took that long to get everything working sometimes. The entire team would be on standby in case something broke.</p>
