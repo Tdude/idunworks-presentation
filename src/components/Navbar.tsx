@@ -12,6 +12,7 @@ interface NavItem {
 const navigation: NavItem[] = [
   { name: 'Home', href: '/' },
   { name: 'Features', href: '/features' },
+  { name: 'Blog', href: '/blog' },
   { name: 'About', href: '/about' },
   { name: 'Pricing', href: '/pricing' },
 ];
