@@ -52,6 +52,10 @@ const WordPressPost: React.FC = () => {
 
               {/* Content */}
               <div className="prose prose-lg dark:prose-invert max-w-none">
+                <h2>I consider myself a WordPress expert, or at least as close as one can come to that title</h2>
+
+                <p>For the past 20 years, I've been working with WP, contributing code, building websites, plugins, themes, managing hosting, and helping businesses understand the platform. I've seen it evolve from a simple blogging tool into a complex ecosystem that's fundamentally broken.</p>
+
                 <p>WordPress used to be beautiful. Simple. A blogging platform that democratized publishing. Anyone could download it, install it, and start writing.</p>
                 
                 <p>That was 2003. This is 2026. What happened in between is a masterclass in how corporations capture open-source projects and turn them into lock-in machines.</p>
@@ -91,7 +95,7 @@ const WordPressPost: React.FC = () => {
                   <li><strong>Themes</strong> became subscription traps</li>
                 </ul>
 
-                <p>The old community—developers building for themselves—got priced out. Replaced by agencies selling $50,000 WordPress sites and SaaS companies pushing monthly subscriptions.</p>
+                <p>The old community—developers building for themselves, got priced out. Replaced by agencies selling $50,000 WordPress sites and SaaS companies pushing monthly subscriptions.</p>
 
                 <h2>The Architecture of Lock-in</h2>
                 
@@ -111,12 +115,12 @@ const WordPressPost: React.FC = () => {
                 <p>Each one creates vendor lock-in. Stop paying, lose functionality. Migrate elsewhere? Good luck exporting your Elementor designs.</p>
 
                 <h3>The Gutenberg Trap</h3>
-                <p>Gutenberg wasn't about improving editing. It was about data capture. Every block you create is WordPress-specific markup that doesn't exist anywhere else.</p>
+                <p>Gutenberg wasn't about improving editing. It was about <i>data capture</i>. Every block you create is WordPress-specific markup that doesn't exist anywhere else.</p>
 
                 <p>Want to move your content? You'll lose all formatting, layouts, and custom elements. Your content is hostage.</p>
 
                 <h3>Hosting Vendor Lock-in</h3>
-                <p>WP Engine, SiteGround, Kinsta, and others don't just host WordPress—they modify it. Proprietary caching, staging systems, and management tools that only work on their platform.</p>
+                <p>WP Engine, SiteGround, Kinsta, One.com and others don't just host WordPress—they modify it. Proprietary caching, staging systems, and management tools that only work on their platform.</p>
 
                 <p>Leave their hosting? Rebuild your deployment pipeline from scratch.</p>
 
@@ -156,13 +160,18 @@ const WordPressPost: React.FC = () => {
                 <p>Smart businesses are noticing:</p>
 
                 <blockquote>
-                  <p><em>"We pay $300/month for WordPress hosting, $50/month for a page builder, $30/month for SEO tools, $40/month for backups, plus developer maintenance. For a blog."</em></p>
+                  <p><em>"We pay $300/month for WordPress extended hosting, $50/month for a page builder, $30/month for SEO tools, $40/month for backups, plus developer maintenance. For a blog."</em></p>
                   <footer>— CMO of a 50-person SaaS company</footer>
                 </blockquote>
 
                 <blockquote>
                   <p><em>"Our WordPress site is so slow we're losing customers. But migrating means rebuilding everything from scratch."</em></p>
                   <footer>— E-commerce founder</footer>
+                </blockquote>
+
+                <blockquote>
+                  <p><em>"Using WooCommerce for our site has degraded into 5 seconds load times for basic product pages. How does a <i>plugin</i> need 4x the allocated memory of any other stuff on our site, <i>and caching</i>?"</em></p>
+                  <footer>— DevOps engineer</footer>
                 </blockquote>
 
                 <blockquote>
@@ -196,7 +205,7 @@ const WordPressPost: React.FC = () => {
                 The "community" is overwhelmingly commercial vendors extracting rent.</p>
 
                 <p><strong>"You can always switch!"</strong><br />
-                To what? After years of Gutenberg blocks, premium themes, and plugin dependencies, migration costs more than staying trapped.</p>
+                To what? After years of Gutenberg blocks, premium themes, and plugin dependencies, migration costs more, even than staying trapped.</p>
 
                 <p><strong>"It's democratizing!"</strong><br />
                 Democratizing what? The ability to pay monthly subscriptions to multiple vendors?</p>
@@ -243,6 +252,8 @@ const WordPressPost: React.FC = () => {
                 </ul>
 
                 <p>Not because we hate WordPress. Because we remember what it used to represent.</p>
+
+                <p>If you are not happy with our services, we will do our best to improve them. As it should be.</p>
 
                 <p>The open web isn't dead. It just went underground while the corporations threw their "community" party.</p>
 
