@@ -17,11 +17,11 @@ const blogPosts: BlogPost[] = [
   {
     slug: 'fastapi-server-setup',
     title: 'Setting Up a FastAPI Server That Actually Works',
-    excerpt: 'Skip the tutorials that break in production. Here\'s how to set up FastAPI properly from day one.',
+    excerpt: 'Skip the tutorials that break in production. Here\'s how to set up FastAPI properly from day one, from someone who made every mistake first.',
     category: 'devops',
     author: 'Tibbe & Brett',
     publishedAt: '2026-02-19',
-    readTime: '8 min'
+    readTime: '18 min'
   },
   {
     slug: 'node-server-deployment',
@@ -35,11 +35,11 @@ const blogPosts: BlogPost[] = [
   {
     slug: 'nginx-quirks',
     title: 'Nginx Quirks: The Stuff the Docs Don\'t Tell You',
-    excerpt: 'Nginx is everywhere, but its behavior is... unique. Here are the gotchas that cost us hours so they don\'t cost you.',
+    excerpt: 'Nginx is everywhere, but its behavior is... unique. Here are the gotchas that cost me hours so they don\'t cost you, from 15+ years of Nginx battles.',
     category: 'devops',
     author: 'Tibbe & Brett',
     publishedAt: '2026-02-19',
-    readTime: '12 min'
+    readTime: '20 min'
   },
   {
     slug: 'docker-explained',
