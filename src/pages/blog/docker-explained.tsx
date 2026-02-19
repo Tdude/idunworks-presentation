@@ -58,19 +58,41 @@ const DockerExplainedPost: React.FC = () => {
 
                 <p>But I'm getting ahead of myself. Let me tell you about the dark days before containers.</p>
 
-                <h2>The Horror Show of Pre-Container Deployment</h2>
+                <h2>The Nightmare of Pre-Container Deployment (a.k.a. "Just Run The Batch File")</h2>
 
-                <p>Picture this: It's 2012. I'm working at a mid-size company with a Rails app. Our deployment process went like this:</p>
+                <p>Imagine it’s around 2015–2018. We’re at a mid-sized company running a mix of hand-compiled C binaries, PHP web frontends, some legacy daemons, and various background workers — all happily fighting for CPU and ports on the same set of bare-metal production servers.</p>
+
+                <p>Our "deployment process" looked roughly like this:</p>
 
                 <ol>
-                  <li>SSH into the production server</li>
-                  <li>Hope the Ruby version matches your dev machine</li>
-                  <li>Run bundle install and pray the gems compile</li>
-                  <li>Restart the server and cross your fingers</li>
-                  <li>Debug why the CSS isn't loading (it's always the asset pipeline)</li>
+                  <li>Wait for the build machine to maybe succeed (statistically it crashed or produced broken binaries ~2 out of 3 times — usually some obscure linking issue, missing header, or glibc version mismatch nobody could reproduce locally).</li>
+                  <li>Pray the C parts compiled without segfaulting the linker.</li>
+                  <li>Once you had something that at least built, copy the artifacts (C binaries, PHP files, configs, shared libs…) to a shared network drive or jump host.</li>
+                  <li>Double-click (or ssh + ./) <strong>the infamous batch/PowerShell script</strong> that would:</li>
+                  <ul>
+                    <li>SSH (or psexec, or whatever horror we were using that week) into ~4 production servers in parallel. At least we were lean...</li>
+                    <li>rsync / scp / copy the new files everywhere</li>
+                    <li>kill -9 every running process that looked remotely related (no graceful shutdown, obviously)</li>
+                    <li>Start the new C daemon, restart Apache/Nginx/PHP-FPM, reload cron jobs, bounce the message queue workers… all at once, across every server</li>
+                  </ul>
+                  <li>Immediately start tailing logs on five different machines because <em>something</em> was guaranteed to be broken.</li>
+                  <li>Spend the next 1–4 hours debugging why:</li>
+                  <ul>
+                    <li>One PHP page 500s only on server #7 (different php.ini? missing extension?)</li>
+                    <li>The C service segfaults immediately on server #3 and #11 (valgrind? lol no time)</li>
+                    <li>Two servers are still running the old binary because ssh hung / timeout / firewall burp</li>
+                    <li>Some shared library version mismatch appeared only after the restart</li>
+                    <li>CPU spikes to 100% because we now have two copies of the same daemon running (killall didn’t catch everything)</li>
+                  </ul>
+                  <li>Roll back by running <em>the same batch script</em> but pointing at the previous folder (assuming someone actually remembered to keep the previous build around…)</li>
+                  <li>Repeat at 2 a.m. because daytime deploys were “too risky for the business”. Fridays were too risky for the business. Afternoons were too risky for the business.</li>
                 </ol>
 
-                <p>I wish I was exaggerating. We had a dedicated "deployment day" every two weeks because it took that long to get everything working. The entire team would be on standby in case something broke.</p>
+                <p>If you're anything like me, you would be <i>laughing your ass off</i> at those memories right now. But it wasn't funny at the time.</p>
+                
+                <p>Containerisation, proper CI/CD, blue-green or even just staging environments felt like science fiction back then. We were living in the stone age of deployment — and the stones were on fire.</p>
+
+                <p>I wish I was exaggerating. We tried to automate the deployment process, but it still took a dedicated "deployment day" every two weeks because it took that long to get everything working sometimes. The entire team would be on standby in case something broke.</p>
 
                 <p>New developer onboarding was a nightmare. "First, install these 12 dependencies in exactly this order, then modify these config files, then sacrifice a goat to the demo gods..."</p>
 
@@ -78,9 +100,9 @@ const DockerExplainedPost: React.FC = () => {
 
                 <p>Docker isn't about being trendy or resume-driven development. It solves a fundamental problem: <strong>environmental inconsistency</strong>.</p>
 
-                <p>You build an app on your MacBook. It uses Python 3.9, PostgreSQL 14, Redis 6.2, and Node 16 for your build pipeline. Plus dozens of system libraries you don't even know about.</p>
+                <p>You build an app on your MacBook. It uses Python 9.9, PostgreSQL 29, Redis 18.2, and Node 76 for your build pipeline (ok ok, I exaggerated the numbers a little :D). Plus dozens of system libraries you don't even know about.</p>
 
-                <p>Your teammate runs Windows with Python 3.8 and PostgreSQL 13. Your CI server runs Ubuntu with different package versions. Your production server is CentOS 7 that was last updated when Obama was president.</p>
+                <p>Your teammate runs Windows with Python 3.14 (2016) and PostgreSQL 14 (2021). Your CI server runs Ubuntu with different package versions. Your production server is CentOS 7 that was last updated when Obama was president.</p>
 
                 <p>Each environment has subtly different behavior. Different package versions. Different file paths. Different default configurations. Your app breaks differently on each one.</p>
 
