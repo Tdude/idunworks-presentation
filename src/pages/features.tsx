@@ -344,7 +344,7 @@ const FeaturesPage: React.FC = () => {
                         
                         {/* Before/After */}
                         <rect x="100" y="180" width="250" height="80" fill="#450a0a" stroke="#dc2626" strokeWidth="1" rx="5"/>
-                        <text x="225" y="200" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="10" fontWeight="bold" fill="#fca5a5">OLD: Corporate Hell</text>
+                        <text x="225" y="200" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="10" fontWeight="bold" fill="#fca5a5">OLD: Corporate Lock-in Hell</text>
                         <text x="110" y="215" fontFamily="Arial, sans-serif" fontSize="8" fill="#fca5a5">git add . && git commit -m "fix stuff"</text>
                         <text x="110" y="230" fontFamily="Arial, sans-serif" fontSize="8" fill="#fca5a5">Pray it doesn't break production</text>
                         <text x="110" y="245" fontFamily="Arial, sans-serif" fontSize="8" fill="#fca5a5">Result: Garbage git history 😭</text>
@@ -613,7 +613,7 @@ const FeaturesPage: React.FC = () => {
           <div className="container-max">
             <div className="text-center max-w-3xl mx-auto">
               <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 dark:text-white mb-6">
-                Ready to Escape Corporate Hell?
+                Ready to Escape Corporate Lock-in Hell?
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-8">
                 Let's build something together. No trials, no demos, no sales calls. Just two rebels making tools that work.

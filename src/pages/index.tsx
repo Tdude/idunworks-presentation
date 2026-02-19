@@ -11,7 +11,7 @@ const HomePage: React.FC = () => {
   return (
     <Layout
       title="Idunworks - Built by Corporate Refugees for Rebels Who Ship"
-      description="Remember when coding was fun? We do. We're ex-corporate developers who escaped the enterprise hellscape to build tools that actually work. No committees, no BS, just code."
+      description="Remember when coding was fun? We do. We're ex-corporate developers who escaped the enterprise lock-in hellscape to build tools that actually work. No committees, no BS, just code."
     >
       <div className="overflow-hidden">
         <HeroSection />

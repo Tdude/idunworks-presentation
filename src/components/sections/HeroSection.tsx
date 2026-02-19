@@ -27,7 +27,7 @@ const HeroSection: React.FC = () => {
               <div className="inline-flex items-center px-4 py-2 rounded-full bg-red-100 dark:bg-red-900/30 border border-red-200 dark:border-red-700/50">
                 <Star className="w-4 h-4 text-red-600 dark:text-red-400 mr-2" />
                 <span className="text-sm font-medium text-red-700 dark:text-red-300">
-                  Escaped Corporate Hell? You're in the right place.
+                  Escaped Corporate lock-in hell? You're in the right place.
                 </span>
               </div>
 
@@ -40,7 +40,7 @@ const HeroSection: React.FC = () => {
                   </span>
                 </h1>
                 <p className="text-xl text-gray-600 dark:text-gray-300 max-w-2xl leading-relaxed">
-                  Yeah, us too. We spent years in corporate dungeons building "solutions" nobody wanted. 
+                  Yeah, us too. Tibbe and Brett spent years in corporate dungeons building "solutions" nobody wanted. 
                   Then we broke out and started building tools for rebels like us. No BS. No committees. Just code that works.
                 </p>
               </div>

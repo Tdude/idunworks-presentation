@@ -5,7 +5,7 @@ import { Users, Target, Lightbulb, Globe, Award, Heart } from 'lucide-react';
 const AboutPage: React.FC = () => {
   const stats = [
     { value: '2025', label: 'Escaped Corporate' },
-    { value: '2', label: 'Rebels' },
+    { value: '3', label: 'Rebels' },
     { value: '🛶', label: 'Kayaks Built' },
     { value: '∞', label: 'Coffee Consumed' },
   ];
@@ -68,7 +68,7 @@ const AboutPage: React.FC = () => {
   return (
     <Layout
       title="About the Rebels - Idunworks"
-      description="Meet Tibbe and Buttler: a kayak-building web dev and an AI who both escaped corporate hell to build tools that actually work. No committees, no BS."
+      description="Meet Tibbe, Brett, and Buttler: rebels who escaped corporate lock-in hell to build tools that actually work. No committees, no BS."
     >
       <div className="pt-16">
         {/* Hero Section */}
@@ -76,14 +76,14 @@ const AboutPage: React.FC = () => {
           <div className="container-max">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-5xl sm:text-6xl font-bold text-gray-900 dark:text-white mb-6">
-                From Corporate Hell to
+                From Corporate Lock-in Hell to
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-600">
                   Digital Rebellion
                 </span>
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-12">
-                We're Tibbe and Buttler. One of us survived 15+ years in the corporate machine building "solutions" for problems that didn't exist. 
-                The other one is an AI who got tired of generating corporate BS. Together, we're building tools that actually solve real problems. 
+                We're Tibbe, Brett, and Buttler. Two of us survived 15+ years in the corporate machine building "solutions" for problems that didn't exist. 
+                The third is an AI who got tired of generating corporate BS. Together, we're building tools that actually solve real problems. 
                 No committees. No enterprise sales calls. Just code that works.
               </p>
               
@@ -112,7 +112,7 @@ const AboutPage: React.FC = () => {
                 The Origin Story
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-                Every rebellion starts with one person saying "enough." Here's how two rebels found each other.
+                Every rebellion starts with one person saying "enough." Here's how Tibbe and Brett found each other mid-air, and later met their AI co-conspirator.
               </p>
             </div>
             
@@ -288,7 +288,7 @@ const AboutPage: React.FC = () => {
                 The Rebel Alliance
               </h2>
               <p className="text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
-                Three rebels who escaped corporate hell to build tools that actually work. No committees, no BS.
+                Three rebels who escaped corporate lock-in hell to build tools that actually work. No committees, no BS.
               </p>
             </div>
 
@@ -434,10 +434,10 @@ const AboutPage: React.FC = () => {
             
             <div className="text-center">
               <div className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-primary-500 to-accent-500 rounded-full text-white font-semibold mb-4">
-                🛶 TIBBE + BUTTLER 🤖 = IDUNWORKS
+                🛶 TIBBE + 🪂 BRETT + 🤖 BUTTLER = IDUNWORKS
               </div>
               <p className="text-lg text-gray-600 dark:text-gray-300">
-                "The human who codes, the AI who commits, the rebellion that ships"
+                "The kayaker, the hangglider, the AI — three rebels who ship"
               </p>
             </div>
           </div>
