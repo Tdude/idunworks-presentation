@@ -104,7 +104,7 @@ const ApiWrestlingPost: React.FC = () => {
 
                 <h3>Instagram: The Unexpected Hero ✅</h3>
                 <p><strong>Status:</strong> Complete victory<br />
-                <strong>Time invested:</strong> 2 hours<br />
+                <strong>Time invested:</strong> 1 hour<br />
                 <strong>Pain level:</strong> Minimal</p>
                 
                 <p>
@@ -126,7 +126,7 @@ const ApiWrestlingPost: React.FC = () => {
 
                 <h3>X (Twitter): The Credit Card Vampire 💳❌</h3>
                 <p><strong>Status:</strong> Technically perfect, blocked by billing system<br />
-                <strong>Time invested:</strong> 4 hours<br />
+                <strong>Time invested:</strong> 2 hours<br />
                 <strong>Pain level:</strong> Maximum frustration</p>
 
                 <p>
@@ -166,8 +166,9 @@ const ApiWrestlingPost: React.FC = () => {
 
                 <ul className="space-y-1">
                   <li><strong>Hour 1-2:</strong> "Just get a Page Access Token"</li>
+                  <li><strong>Hour 2-3:</strong> "Oh, so this is my login now? What permissions does this one need?"</li>
                   <li><strong>Hour 3-4:</strong> "Why does my user token not see any pages?"</li>
-                  <li><strong>Hour 5-6:</strong> "Maybe I need different permissions?"</li>
+                  <li><strong>Hour 5-6:</strong> "Maybe I need different permissions again?"</li>
                   <li><strong>Hour 7-8:</strong> "Is this even a real business page or am I losing my mind?"</li>
                 </ul>
 
@@ -192,7 +193,7 @@ const ApiWrestlingPost: React.FC = () => {
                     <div>3. Multi-Platform Posting API</div>
                     <div className="pl-4">↓</div>
                     <div>4. Instagram: ✅ Working perfectly</div>
-                    <div className="pl-4">LinkedIn: ✅ 99% complete (needs backend)</div>
+                    <div className="pl-4">LinkedIn: ✅ 99% complete (needs my backend, pun intended)</div>
                     <div className="pl-4">X: 🟡 Ready to go (blocked by billing)</div>
                     <div className="pl-4">Facebook: 🟡 Maybe works (blocked by confusion)</div>
                   </div>
@@ -204,10 +205,10 @@ const ApiWrestlingPost: React.FC = () => {
                 <p>The hardest problems weren't coding problems:</p>
                 <ul>
                   <li>X's broken billing system (not my code)</li>
-                  <li>Facebook's hidden app review process (not documented)</li>
+                  <li>Facebook's hidden app review process and being totally lost in a maze (not documented, no map)</li>
                   <li>LinkedIn's company verification (reasonable but not obvious)</li>
                 </ul>
-                <p><strong>Only Instagram</strong> presented purely technical challenges that could be solved with better code.</p>
+                <p><strong>Only Instagram</strong> presented purely technical challenges that could be solved with better code. Although even Instagram had some political aspects.</p>
 
                 <h3>2. Documentation Quality Varies Wildly</h3>
                 <p><strong>LinkedIn:</strong> "Here's what you need to do, here's how to do it, here are the error codes when it fails."</p>
@@ -240,7 +241,7 @@ const ApiWrestlingPost: React.FC = () => {
                 </div>
 
                 <p>
-                  <strong>Instagram automation is live and working perfectly.</strong> LinkedIn is 99% done. The others... we'll see.
+                  <strong>Instagram automation is live and working.</strong> LinkedIn is 99% done. The others... we'll see.
                 </p>
 
                 <p>
