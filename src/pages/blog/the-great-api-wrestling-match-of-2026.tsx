@@ -44,7 +44,7 @@ const ApiWrestlingPost: React.FC = () => {
 
                 <div className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400">
                   <User className="w-4 h-4" />
-                  <span>Tibbe & Buttler</span>
+                  <span>Tibbe</span>
                   <span>•</span>
                   <time>February 22, 2026</time>
                 </div>

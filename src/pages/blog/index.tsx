@@ -19,7 +19,7 @@ const blogPosts: BlogPost[] = [
     title: 'The Great API Wrestling Match of 2026',
     excerpt: 'What started as "let\'s quickly set up social media posting" turned into a 12-hour battle with Facebook\'s broken billing, X\'s credit requirements, and LinkedIn\'s bureaucracy. Here\'s what I learned about modern API development.',
     category: 'devops',
-    author: 'Tibbe & Buttler',
+    author: 'Tibbe',
     publishedAt: '2026-02-22',
     readTime: '15 min'
   },
@@ -37,7 +37,7 @@ const blogPosts: BlogPost[] = [
     title: 'The AI Revolution\'s Hidden Fallout: Why Your Codebase is Becoming Unmaintainable',
     excerpt: 'The AI revolution is upon us, but it\'s not all sunshine and rainbows. Here\'s what\'s really happening to our codebases and why you need to pay attention.',
     category: 'devops',
-    author: 'Tibbe & Buttler',
+    author: 'Tibbe',
     publishedAt: '2026-02-21',
     readTime: '18 min'
   },
