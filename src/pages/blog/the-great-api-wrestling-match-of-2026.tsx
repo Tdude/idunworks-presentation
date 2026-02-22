@@ -62,7 +62,7 @@ const ApiWrestlingPost: React.FC = () => {
                 </p>
                 <p className="font-semibold">Famous last words.</p>
                 <p>
-                  12 hours later, with Instagram automation working perfectly, LinkedIn 99% complete, X blocked by billing issues, and Facebook lost in permission hell, I've learned that modern API development is less "development" and more "bureaucracy navigation with occasional coding breaks."
+                  12 hours later, with Instagram automation working well, LinkedIn 99% complete, X blocked by billing issues, and Facebook lost in permission hell, I've learned that modern API development is less "development" and more "bureaucracy navigation with occasional coding breaks."
                 </p>
 
                 {/* API Battle Results */}
@@ -80,7 +80,7 @@ const ApiWrestlingPost: React.FC = () => {
                       <AlertTriangle className="w-5 h-5 text-yellow-600" />
                       <h4 className="font-semibold text-yellow-800 dark:text-yellow-200">LinkedIn: 99% Done</h4>
                     </div>
-                    <p className="text-sm text-yellow-700 dark:text-yellow-300">OAuth working perfectly, just needs backend infrastructure.</p>
+                    <p className="text-sm text-yellow-700 dark:text-yellow-300">OAuth working, just needs (my) backend infrastructure.</p>
                   </div>
                   
                   <div className="p-4 border border-red-200 dark:border-red-800 rounded-lg bg-red-50 dark:bg-red-900/20">
@@ -88,7 +88,7 @@ const ApiWrestlingPost: React.FC = () => {
                       <XCircle className="w-5 h-5 text-red-600" />
                       <h4 className="font-semibold text-red-800 dark:text-red-200">X: Billing Hell</h4>
                     </div>
-                    <p className="text-sm text-red-700 dark:text-red-300">Perfect technical setup, broken payment system for European customers.</p>
+                    <p className="text-sm text-red-700 dark:text-red-300">Working technical setup, broken payment system for European customers.</p>
                   </div>
                   
                   <div className="p-4 border border-red-200 dark:border-red-800 rounded-lg bg-red-50 dark:bg-red-900/20">
@@ -143,7 +143,7 @@ const ApiWrestlingPost: React.FC = () => {
                   X API now requires <strong>paid credits</strong>. Fine, I'll pay. Except their billing system is completely broken for European customers. My valid credit card (works everywhere including Stripe) gets rejected with zero explanation.
                 </p>
 
-                <p>The technical work was flawless:</p>
+                <p>The technical work was actually enjoyable and flawless:</p>
                 <ul>
                   <li>OAuth 1.0a signature generation ✅</li>
                   <li>Production app configuration ✅</li>
@@ -154,7 +154,7 @@ const ApiWrestlingPost: React.FC = () => {
                 <p><strong>The billing system:</strong> Completely broken ❌</p>
 
                 <p>
-                  This is the new reality: X charges for API access but can't process international payments. It's like having a perfect restaurant that only accepts Monopoly money.
+                  This is the new reality: X charges for API access but can't process international payments. It's like having a perfect restaurant that only accepts Monopoly money. The FU**CK is wrong with you? Take my money already!
                 </p>
 
                 <h3>Facebook: The Kafkaesque Nightmare 😱❌</h3>
@@ -234,7 +234,7 @@ const ApiWrestlingPost: React.FC = () => {
                 <h2>The Bottom Line</h2>
                 
                 <div className="bg-gray-50 dark:bg-gray-800/50 border border-gray-200 dark:border-gray-700 rounded-lg p-6 my-8">
-                  <p><strong>What I thought this would be:</strong> 2 hours of OAuth setup</p>
+                  <p><strong>What I thought this would be:</strong> 2-3 hours of OAuth setup</p>
                   <p><strong>What it actually was:</strong> 12-hour deep dive into modern API dysfunction</p>
                   <p className="mt-4"><strong>What I built:</strong> Professional-grade social media automation with AI image generation</p>
                   <p><strong>What I learned:</strong> Sometimes the real challenge isn't the coding—it's surviving the platforms</p>
