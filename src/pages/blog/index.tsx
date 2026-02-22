@@ -7,13 +7,40 @@ interface BlogPost {
   slug: string;
   title: string;
   excerpt: string;
-  category: 'devops' | 'webadmin';
+  category: 'devops' | 'webadmin' | 'marketing';
   author: string;
   publishedAt: string;
   readTime: string;
 }
 
 const blogPosts: BlogPost[] = [
+  {
+    slug: 'the-great-api-wrestling-match-of-2026',
+    title: 'The Great API Wrestling Match of 2026',
+    excerpt: 'What started as "let\'s quickly set up social media posting" turned into a 12-hour battle with Facebook\'s broken billing, X\'s credit requirements, and LinkedIn\'s bureaucracy. Here\'s what I learned about modern API development.',
+    category: 'devops',
+    author: 'Tibbe & Buttler',
+    publishedAt: '2026-02-22',
+    readTime: '15 min'
+  },
+      {
+    slug: 'ai-blackboxing',
+    title: 'AI Blackbox Companies',
+    excerpt: 'What about you being the board and CEO of every company you know of? To do whatever you like, order your staff to do tedious but efficient work and lean back and be the mastermind of it all? Now you can and here is how.',
+    category: 'marketing',
+    author: 'Tibbe',
+    publishedAt: '2026-02-21',
+    readTime: '18 min'
+  },
+    {
+    slug: 'ai-revolution-fallout',
+    title: 'The AI Revolution\'s Hidden Fallout: Why Your Codebase is Becoming Unmaintainable',
+    excerpt: 'The AI revolution is upon us, but it\'s not all sunshine and rainbows. Here\'s what\'s really happening to our codebases and why you need to pay attention.',
+    category: 'devops',
+    author: 'Tibbe & Buttler',
+    publishedAt: '2026-02-21',
+    readTime: '18 min'
+  },
   {
     slug: 'fastapi-server-setup',
     title: 'Setting Up a FastAPI Server That Actually Works',
@@ -90,12 +117,14 @@ const blogPosts: BlogPost[] = [
 
 const categoryColors = {
   devops: 'bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-300',
-  webadmin: 'bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300'
+  webadmin: 'bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300',
+  marketing: 'bg-purple-100 text-purple-800 dark:bg-purple-900/30 dark:text-purple-300'
 };
 
 const categoryLabels = {
   devops: 'DevOps',
-  webadmin: 'Web Admin'
+  webadmin: 'Web Admin',
+  marketing: 'Marketing & Strategy'
 };
 
 const BlogPage: React.FC = () => {
