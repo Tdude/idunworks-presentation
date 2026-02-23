@@ -52,11 +52,11 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
               {/* Content */}
               <div className="prose prose-lg dark:prose-invert max-w-none">
-                <p>A couple of years ago, I got that sinking feeling when I tried logging into my email one morning and nothing worked. Turns out, someone halfway across the world had my password—probably from one of those massive credential-stuffing lists floating around the dark web—and they were in.</p>
+                <p>A couple of years ago, I got that sinking feeling when I tried logging into my email one morning and nothing worked. Someone halfway across the world had my password—probably from one of those credential-stuffing lists floating around the dark web—and they were in.</p>
 
                 <p>They didn't drain my bank account (thankfully I had different passwords there), but they read private messages, tried changing recovery options, and caused enough chaos that I spent days locking everything down and notifying people.</p>
 
-                <p>That experience made me stop treating security as "someone else's problem." In 2026, with breaches exposing billions of credentials, the stakes feel even higher—and the fixes are simpler than most people think.</p>
+                <p>That experience made me stop treating security as "someone else's problem." In 2026, with breaches exposing billions of credentials, the stakes are higher—and the fixes are simpler than most people think.</p>
 
                 <h2>The Reality Check: Passwords Alone Aren't Cutting It Anymore</h2>
 
@@ -66,7 +66,7 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
                 <p>When one site gets breached (and they do—think of the ongoing fallout from huge 2025 leaks exposing billions of records), attackers try those same credentials everywhere else. It's called credential stuffing, and it's behind a huge chunk of account takeovers.</p>
 
-                <p><strong>Verizon's latest reports highlight that stolen credentials play a role in up to 88% of certain attack patterns.</strong> One compromised password can domino into email, banking, work accounts—everything. I've seen friends lose access to family photos, freelance gigs, even crypto wallets because of reuse. It's not theoretical; it's personal and painful.</p>
+                <p><strong>Verizon's latest reports show stolen credentials play a role in up to 88% of certain attack patterns.</strong> One compromised password can cascade into email, banking, work accounts—everything. I've watched friends lose access to family photos, freelance gigs, even crypto wallets because of reuse. It's not theoretical; it's personal and painful.</p>
 
                 <h2>Why Adding 2FA Changes Everything</h2>
 
@@ -96,7 +96,7 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
                 <p>Here's the part I resisted longest: switching to a password manager. I thought, "I'll never remember 50 random strings." But that's the point—you don't have to.</p>
 
-                <p>Tools like Bitwarden, 1Password, or built-in ones from Apple/Google generate and store insanely strong passwords (20+ random characters), autofill them, and alert you to breaches or weak ones.</p>
+                <p>Tools like Bitwarden, 1Password, or built-in ones from Apple/Google generate and store strong passwords (20+ random characters), autofill them, and alert you to breaches or weak ones.</p>
 
                 <p>Adoption is growing—around 36% of U.S. adults use one now—but that's still low. People stick with memorization or browser storage because it's "easier," yet those habits leave doors wide open.</p>
 
@@ -158,7 +158,7 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
                 <p><strong>This week (30 minutes):</strong></p>
                 <ul>
-                  <li>Sign up for a password manager (Bitwarden is free and excellent)</li>
+                  <li>Sign up for a password manager (Bitwarden is free and works well)</li>
                   <li>Import your existing passwords from your browser</li>
                   <li>Enable 2FA on your password manager</li>
                 </ul>
@@ -180,7 +180,7 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
                 <p>Now, when I see news about a massive breach, my reaction is: "Oh well, I'll change that one unique password if needed." When I get a phishing email, I'm not worried about clicking the wrong link because 2FA would stop the attack anyway.</p>
 
-                <p>Security isn't about being invincible; it's about raising the bar so high that attackers move on to easier targets. I've been there—locked out, stressed, fixing what could have been prevented.</p>
+                <p>Security isn't about being invincible; it's about raising the bar high enough that attackers move on to easier targets. I've been there—locked out, stressed, fixing what could have been prevented.</p>
 
                 <p>These days, with a strong unique password plus 2FA everywhere, that fear is gone. The tiny daily hassle is nothing next to the alternative.</p>
 
@@ -200,7 +200,7 @@ const TwoFactorPasswordsPost: React.FC = () => {
 
                 <p>The direct financial damage was zero. The time and mental cost was significant.</p>
 
-                <p>Compare that to the 45 minutes it took to set up a password manager and enable 2FA on my important accounts. The ROI on basic security is ridiculous.</p>
+                <p>Compare that to the 45 minutes it took to set up a password manager and enable 2FA on my important accounts. The return on basic security is clear.</p>
 
                 <p>Don't learn this the hard way. Start today.</p>
               </div>
